@@ -1,0 +1,19 @@
+INHERIT: mkdocs-base.yaml
+
+# Orbital display name (ENH-009). A training's identity is <org>/<repo>; this
+# is only what learners see, so it need not match the site title below.
+# mkdocs does not know this key and warns about it — that is expected.
+training_name: "Kubernetes 101"
+site_name: "Dynatrace Enablement Lab: BUG-214 Public Fixture"
+repo_name: "View Code on GitHub"
+repo_url: "https://github.com/dynatrace-wwse/test-bug214-public-fixture"
+nav:
+  - "Welcome": index.md
+  - "Prerequisites": prerequisites.md
+  - "1. Deploy the Operator": 1-deploy-operator.md
+  - "2. Deploy the DynaKube": 2-deploy-dynakube.md
+  - "3. Restart Application Services": 3-restart-services.md
+  - "Resources": resources.md
+
+extra:
+  rum_snippet: "https://js-cdn.dynatrace.com/jstag/1612cf70810/bf81393wlb/f20e348d38e305a8_complete.js"
