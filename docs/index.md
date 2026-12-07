@@ -41,3 +41,55 @@ Open the **Terminal** tab above at any time to run kubectl commands directly aga
 
 !!! tip "Before you start"
     Click **Start Environment** in the status bar above to provision your live environment. The shell check buttons on each step will not be active until the environment is ready.
+
+## Knowledge check (worker 351 — ENH-199 multi-select proof)
+
+<!-- LAB_QUESTION
+type: multiple-choice
+question: "351-Q1 single: Which tool manages DynaKube resources?"
+options:
+  - "The Dynatrace Operator"
+  - "kube-proxy"
+  - "CoreDNS"
+correct: 0
+-->
+
+<!-- LAB_QUESTION
+type: multiple-choice
+question: "351-Q2 multi (answer exactly): Which of these does Grail store?"
+options:
+  - "Logs"
+  - "Spans"
+  - "Container images"
+correct: [0, 1]
+-->
+
+<!-- LAB_QUESTION
+type: multiple-choice
+question: "351-Q3 multi (answer partially): Which are Kubernetes workload kinds?"
+options:
+  - "Deployment"
+  - "StatefulSet"
+  - "DaemonSet"
+  - "Dashboard"
+correct: [0, 1, 2]
+-->
+
+<!-- LAB_QUESTION
+type: multiple-choice
+question: "351-Q4 multi (answer wrong): Which are DQL commands?"
+options:
+  - "fetch"
+  - "filter"
+  - "kubectl"
+correct: [0, 1]
+-->
+
+<!-- LAB_QUESTION
+type: multiple-choice
+question: "351-Q5 broken on purpose: import must drop this with a warning"
+options:
+  - "a"
+  - "b"
+correct: [0, 5]
+-->
